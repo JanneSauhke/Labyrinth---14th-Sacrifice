@@ -3,14 +3,22 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+public class LackofVasesTextFader : MonoBehaviour
 {
     [SerializeField] Image textFader;
     [SerializeField] TMP_Text vaseTXT;
     float textFadeTimer = 1f;
     float imageFadeTimer = 0.25f;
-    void Start()
+    public void NotEnough()
     {
+        vaseTXT.enabled = true;
+        textFader.enabled = true;
+        Color newColor = textFader.color;
+        Color textColor = vaseTXT.color;
+        textColor.a = 255f;
+        newColor.a = 255f;
+        vaseTXT.color = textColor;
+        textFader.color = newColor;
         StartCoroutine(Fade());
     }
     private YieldInstruction fadeInstruction = new YieldInstruction();
@@ -38,5 +46,7 @@ public class NewMonoBehaviourScript : MonoBehaviour
         elapsedTime = 0;
         vaseTXT.enabled = false;
         textFader.enabled = false;
+
+        gameObject.SetActive(false);
     }
 }

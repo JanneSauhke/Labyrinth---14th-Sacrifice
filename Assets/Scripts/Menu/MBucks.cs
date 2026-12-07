@@ -11,7 +11,7 @@ public class MBucks : MonoBehaviour
     private int boughtCosmetic;
     public GameObject visualBucks;
     [SerializeField] TextMeshProUGUI cash;
-    [SerializeField] GameObject notEnoughBucks;
+    GameObject notEnoughBucks;
     [SerializeField] GameObject boughtLiv;
     [SerializeField] GameObject boughtOi;
     [SerializeField] GameObject boughtSpe;
@@ -34,12 +34,15 @@ public class MBucks : MonoBehaviour
         if(mBucks >= 75)
         {
             mBucks = mBucks - 75;
+            PlayerPrefs.SetInt("PaidBucks", mBucks);
             PlayerPrefs.SetInt("BoughtLives", 1);
+            UpdateBucks();
             boughtLiv.SetActive(false);
         }
         else
         {
             notEnoughBucks.SetActive(true);
+            notEnoughBucks.GetComponent<LackofVasesTextFader>().NotEnough();
         }
     }
     public void PurchaseOilCap()
@@ -47,12 +50,15 @@ public class MBucks : MonoBehaviour
         if (mBucks >= 100)
         {
             mBucks = mBucks - 100;
+            PlayerPrefs.SetInt("PaidBucks", mBucks);
             PlayerPrefs.SetInt("BoughtOil", 1);
+            UpdateBucks();
             boughtOi.SetActive(false);
         }
         else
         {
             notEnoughBucks.SetActive(true);
+            notEnoughBucks.GetComponent<LackofVasesTextFader>().NotEnough();
         }
     }
     public void PurchaseMoveSpeed()
@@ -60,12 +66,15 @@ public class MBucks : MonoBehaviour
         if (mBucks >= 150)
         {
             mBucks = mBucks - 150;
+            PlayerPrefs.SetInt("PaidBucks", mBucks);
             PlayerPrefs.SetInt("BoughMoveSpeed", 1);
+            UpdateBucks();
             boughtSpe.SetActive(false);
         }
         else
         {
             notEnoughBucks.SetActive(true);
+            notEnoughBucks.GetComponent<LackofVasesTextFader>().NotEnough();
         }
     }
     public void PurchaseTraps()
@@ -73,12 +82,15 @@ public class MBucks : MonoBehaviour
         if (mBucks >= 155)
         {
             mBucks = mBucks - 155;
+            PlayerPrefs.SetInt("PaidBucks", mBucks);
             PlayerPrefs.SetInt("BoughtTraps", 1);
+            UpdateBucks();
             boughtTra.SetActive(false);
         }
         else
         {
             notEnoughBucks.SetActive(true);
+            notEnoughBucks.GetComponent<LackofVasesTextFader>().NotEnough();
         }
     }
     public void newSkinPlayer()
@@ -86,12 +98,15 @@ public class MBucks : MonoBehaviour
         if (mBucks >= 399)
         {
             mBucks = mBucks - 399;
+            PlayerPrefs.SetInt("PaidBucks", mBucks);
             PlayerPrefs.SetInt("BoughtSkin", 1);
+            UpdateBucks();
             boughtCos.SetActive(false);
         }
         else
         {
             notEnoughBucks.SetActive(true);
+            notEnoughBucks.GetComponent<LackofVasesTextFader>().NotEnough();
         }
     }
     public void DevClearPurchases()
@@ -104,6 +119,7 @@ public class MBucks : MonoBehaviour
     }
     private void Start()
     {
+        notEnoughBucks = GameObject.Find("VaseTextFader");
         boughtLives = PlayerPrefs.GetInt("BoughtLives");
         boughtOil = PlayerPrefs.GetInt("BoughtOil");
         boughtSpeed = PlayerPrefs.GetInt("BoughMoveSpeed");
