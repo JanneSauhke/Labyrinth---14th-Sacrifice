@@ -1,0 +1,792 @@
+fileFormatVersion: 2
+guid: 0f95b8011751de34792e38dd616bdf92
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1826667213933490662
+    second: Settings_menu_ui_audio_assets_0
+  - first:
+      213: 321873775202899672
+    second: Settings_menu_ui_audio_assets_1
+  - first:
+      213: 1149969514667959867
+    second: Settings_menu_ui_audio_assets_2
+  - first:
+      213: 3080214642572689895
+    second: Settings_menu_ui_audio_assets_3
+  - first:
+      213: -3212387887072833851
+    second: Settings_menu_ui_audio_assets_4
+  - first:
+      213: -7230781007759967999
+    second: Settings_menu_ui_audio_assets_5
+  - first:
+      213: -5555830588068513346
+    second: Settings_menu_ui_audio_assets_6
+  - first:
+      213: 2964155997190920072
+    second: Settings_menu_ui_audio_assets_7
+  - first:
+      213: -9119490135665074917
+    second: Settings_menu_ui_audio_assets_8
+  - first:
+      213: -7539940279350305677
+    second: Settings_menu_ui_audio_assets_9
+  - first:
+      213: -8783986129480925980
+    second: Settings_menu_ui_audio_assets_10
+  - first:
+      213: 7301002309401201308
+    second: Settings_menu_ui_audio_assets_11
+  - first:
+      213: 7397308318991316021
+    second: Settings_menu_ui_audio_assets_12
+  - first:
+      213: 6425816289349938042
+    second: Settings_menu_ui_audio_assets_13
+  - first:
+      213: 2877865564341248194
+    second: Settings_menu_ui_audio_assets_14
+  - first:
+      213: 8241712714132473915
+    second: Settings_menu_ui_audio_assets_15
+  - first:
+      213: -6991917731024643347
+    second: Settings_menu_ui_audio_assets_16
+  - first:
+      213: 863641790773602151
+    second: Settings_menu_ui_audio_assets_17
+  - first:
+      213: 2549701079359321300
+    second: Settings_menu_ui_audio_assets_18
+  - first:
+      213: 8009073669023868535
+    second: Settings_menu_ui_audio_assets_19
+  - first:
+      213: 8629148784945261931
+    second: Settings_menu_ui_audio_assets_20
+  - first:
+      213: -7382499274620116101
+    second: Settings_menu_ui_audio_assets_21
+  - first:
+      213: 6871622369089222862
+    second: Settings_menu_ui_audio_assets_22
+  - first:
+      213: 7141200935211620193
+    second: Settings_menu_ui_audio_assets_23
+  - first:
+      213: 6302067657394137752
+    second: Settings_menu_ui_audio_assets_24
+  - first:
+      213: -2884396965263105501
+    second: Settings_menu_ui_audio_assets_25
+  - first:
+      213: 2191994519617848072
+    second: Settings_menu_ui_audio_assets_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Settings_Back
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 708
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1bb592720a95910800000000000000
+      internalID: 1826667213933490662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute1
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 755
+        width: 148
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d69b714e76877400800000000000000
+      internalID: 321873775202899672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute_Off
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 772
+        width: 80
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36ef484e2385ff00800000000000000
+      internalID: 1149969514667959867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_General_Highlight
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 670
+        width: 277
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10973d7dbfa17ab90800000000000000
+      internalID: -7230781007759967999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_General
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 670
+        width: 277
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb93de52489b5e2b0800000000000000
+      internalID: -5555830588068513346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute2
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 685
+        width: 148
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8879867bc2cc22920800000000000000
+      internalID: 2964155997190920072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Audio_Highlight
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 568
+        width: 277
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d110be900117180800000000000000
+      internalID: -9119490135665074917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Audio
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 568
+        width: 277
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c5aa5a340cc5790800000000000000
+      internalID: -7539940279350305677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute3
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 615
+        width: 148
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecb450a723091680800000000000000
+      internalID: -8783986129480925980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Controls_Highlight
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 466
+        width: 277
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a4a240bee525560800000000000000
+      internalID: 7301002309401201308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Controls
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 466
+        width: 277
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534f48739b488a660800000000000000
+      internalID: 7397308318991316021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute4
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 545
+        width: 148
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b2f96aed51d2950800000000000000
+      internalID: 6425816289349938042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute5
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 473
+        width: 148
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0a3e1bb7b30f720800000000000000
+      internalID: 2877865564341248194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Graphics_Highlight
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 364
+        width: 277
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38cfaa0c02706270800000000000000
+      internalID: 8241712714132473915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Graphics
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 364
+        width: 277
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea558f4ed7b7fe90800000000000000
+      internalID: -6991917731024643347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute6
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 405
+        width: 148
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7672e3802a54cfb00800000000000000
+      internalID: 863641790773602151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute7
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 337
+        width: 148
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d474ae6f9b526320800000000000000
+      internalID: 2549701079359321300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Audio_Icon
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 255
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7762a1e6112f52f60800000000000000
+      internalID: 8009073669023868535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Slider_Full
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 256
+        width: 374
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8f0342328ec5f50800000000000000
+      internalID: 6871622369089222862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Slider_Handle
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 250
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167d9f43a64aa1360800000000000000
+      internalID: 7141200935211620193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute8
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 267
+        width: 148
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89aa4750521757750800000000000000
+      internalID: 6302067657394137752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Audio_Mute_On
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 282
+        width: 58
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32227460e3098f7d0800000000000000
+      internalID: -2884396965263105501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Slider_Border
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 176
+        width: 374
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b024065741f3c10438142170b62e5a80
+      internalID: 3080214642572689895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Settings_Slider_Fill
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 96
+        width: 374
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f93e2a2dc6c4834d8b5dde5452d8d20
+      internalID: -3212387887072833851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1a3947f15fbe1414d9ca03cad5b0eb85
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Audio_Mute1: 321873775202899672
+      Audio_Mute2: 2964155997190920072
+      Audio_Mute3: -8783986129480925980
+      Audio_Mute4: 6425816289349938042
+      Audio_Mute5: 2877865564341248194
+      Audio_Mute6: 863641790773602151
+      Audio_Mute7: 2549701079359321300
+      Audio_Mute8: 6302067657394137752
+      Audio_Mute_Off: 1149969514667959867
+      Audio_Mute_On: -2884396965263105501
+      Settings_Audio: -7539940279350305677
+      Settings_Audio_Highlight: -9119490135665074917
+      Settings_Audio_Icon: 8009073669023868535
+      Settings_Back: 1826667213933490662
+      Settings_Controls: 7397308318991316021
+      Settings_Controls_Highlight: 7301002309401201308
+      Settings_General: -5555830588068513346
+      Settings_General_Highlight: -7230781007759967999
+      Settings_Graphics: -6991917731024643347
+      Settings_Graphics_Highlight: 8241712714132473915
+      Settings_Slider_Border: 3080214642572689895
+      Settings_Slider_Fill: -3212387887072833851
+      Settings_Slider_Full: 6871622369089222862
+      Settings_Slider_Handle: 7141200935211620193
+      Settings_menu_ui_audio_assets_20: 8629148784945261931
+      Settings_menu_ui_audio_assets_21: -7382499274620116101
+      Settings_menu_ui_audio_assets_26: 2191994519617848072
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1886 @@
+fileFormatVersion: 2
+guid: b3440d719ba21f949b456e598de34ee5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2915760470440526444
+    second: asses spread sheet 6_0
+  - first:
+      213: -7924994047747484479
+    second: asses spread sheet 6_1
+  - first:
+      213: -5800516149959231034
+    second: asses spread sheet 6_2
+  - first:
+      213: -9128038629156143813
+    second: asses spread sheet 6_3
+  - first:
+      213: -177474382344885050
+    second: asses spread sheet 6_4
+  - first:
+      213: 7390028042880053227
+    second: asses spread sheet 6_5
+  - first:
+      213: -1071711419713771672
+    second: asses spread sheet 6_6
+  - first:
+      213: -3772889855596309592
+    second: asses spread sheet 6_7
+  - first:
+      213: -8079213635843728102
+    second: asses spread sheet 6_8
+  - first:
+      213: 5863991816531892424
+    second: asses spread sheet 6_9
+  - first:
+      213: -6627550529468696223
+    second: asses spread sheet 6_10
+  - first:
+      213: 8023071106985182589
+    second: asses spread sheet 6_11
+  - first:
+      213: -5778891280320776455
+    second: asses spread sheet 6_12
+  - first:
+      213: -6917007240395259725
+    second: asses spread sheet 6_13
+  - first:
+      213: -3792341735799421861
+    second: asses spread sheet 6_14
+  - first:
+      213: 8635648317253846656
+    second: asses spread sheet 6_15
+  - first:
+      213: 6614897296434927758
+    second: asses spread sheet 6_16
+  - first:
+      213: 4784424957784536980
+    second: asses spread sheet 6_17
+  - first:
+      213: -4359841792576507557
+    second: asses spread sheet 6_18
+  - first:
+      213: 35148119417913830
+    second: asses spread sheet 6_19
+  - first:
+      213: 7943227934776803860
+    second: asses spread sheet 6_20
+  - first:
+      213: 428406958183760151
+    second: asses spread sheet 6_21
+  - first:
+      213: -4074486483625739420
+    second: asses spread sheet 6_22
+  - first:
+      213: -4157283511322152620
+    second: asses spread sheet 6_23
+  - first:
+      213: -8778545221125176221
+    second: asses spread sheet 6_24
+  - first:
+      213: -2072589573795019316
+    second: asses spread sheet 6_25
+  - first:
+      213: 1487013094017967344
+    second: asses spread sheet 6_26
+  - first:
+      213: 8725124237867189519
+    second: asses spread sheet 6_27
+  - first:
+      213: -48332329760791035
+    second: asses spread sheet 6_28
+  - first:
+      213: -7750709575277591317
+    second: asses spread sheet 6_29
+  - first:
+      213: 2670600758577894095
+    second: asses spread sheet 6_30
+  - first:
+      213: -8181585626191248472
+    second: asses spread sheet 6_31
+  - first:
+      213: -5487867368596521253
+    second: asses spread sheet 6_32
+  - first:
+      213: 877262086511585566
+    second: asses spread sheet 6_33
+  - first:
+      213: -3225487569493883252
+    second: asses spread sheet 6_34
+  - first:
+      213: 1848210265421598042
+    second: asses spread sheet 6_35
+  - first:
+      213: 6264237666767811542
+    second: asses spread sheet 6_36
+  - first:
+      213: 1922003361679714944
+    second: asses spread sheet 6_37
+  - first:
+      213: 2528338156322042745
+    second: asses spread sheet 6_38
+  - first:
+      213: 4238726326627482524
+    second: asses spread sheet 6_39
+  - first:
+      213: -4733275420928529001
+    second: asses spread sheet 6_40
+  - first:
+      213: 8156235108982060465
+    second: asses spread sheet 6_41
+  - first:
+      213: -7744976087363073835
+    second: asses spread sheet 6_42
+  - first:
+      213: 7114379663459214908
+    second: asses spread sheet 6_43
+  - first:
+      213: 5173748545002249675
+    second: asses spread sheet 6_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: asses spread sheet 6_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 448
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c62cbb213bcd67820800000000000000
+      internalID: 2915760470440526444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 457
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c41de8e6e3c40290800000000000000
+      internalID: -7924994047747484479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 448
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 2, y: -15}
+        - {x: 3, y: -15}
+        - {x: 3, y: -13}
+        - {x: 4, y: -13}
+        - {x: 4, y: -10}
+        - {x: 5, y: -10}
+        - {x: 5, y: -7}
+        - {x: 6, y: -7}
+        - {x: 6, y: -4}
+        - {x: 7, y: -4}
+        - {x: 7, y: 3}
+        - {x: 8, y: 3}
+        - {x: 8, y: 5}
+        - {x: 9, y: 5}
+        - {x: 9, y: 7}
+        - {x: 10, y: 7}
+        - {x: 10, y: 14}
+        - {x: 9, y: 14}
+        - {x: 9, y: 15}
+        - {x: 6, y: 15}
+        - {x: 6, y: 16}
+        - {x: -6, y: 16}
+        - {x: -6, y: 15}
+        - {x: -9, y: 15}
+        - {x: -9, y: 14}
+        - {x: -10, y: 14}
+        - {x: -10, y: 7}
+        - {x: -9, y: 7}
+        - {x: -9, y: 5}
+        - {x: -8, y: 5}
+        - {x: -8, y: 3}
+        - {x: -7, y: 3}
+        - {x: -7, y: -4}
+        - {x: -6, y: -4}
+        - {x: -6, y: -7}
+        - {x: -5, y: -7}
+        - {x: -5, y: -10}
+        - {x: -4, y: -10}
+        - {x: -4, y: -13}
+        - {x: -3, y: -13}
+        - {x: -3, y: -15}
+        - {x: -2, y: -15}
+        - {x: -2, y: -16}
+        - {x: 2, y: -16}
+      - - {x: -8, y: 6}
+        - {x: -8, y: 8}
+        - {x: -9, y: 8}
+        - {x: -9, y: 13}
+        - {x: -8, y: 13}
+        - {x: -8, y: 14}
+        - {x: -6, y: 14}
+        - {x: -6, y: 13}
+        - {x: -5, y: 13}
+        - {x: -5, y: 12}
+        - {x: -4, y: 12}
+        - {x: -4, y: 12}
+        - {x: -4, y: 11}
+        - {x: -3, y: 11}
+        - {x: -3, y: 8}
+        - {x: -4, y: 8}
+        - {x: -4, y: 7}
+        - {x: -5, y: 7}
+        - {x: -5, y: 6}
+        - {x: -6, y: 6}
+        - {x: -6, y: 4}
+        - {x: -7, y: 4}
+        - {x: -7, y: 6}
+      - - {x: 5, y: 7}
+        - {x: 4, y: 7}
+        - {x: 4, y: 8}
+        - {x: 3, y: 8}
+        - {x: 3, y: 11}
+        - {x: 4, y: 11}
+        - {x: 4, y: 12}
+        - {x: 5, y: 12}
+        - {x: 5, y: 13}
+        - {x: 6, y: 13}
+        - {x: 6, y: 14}
+        - {x: 8, y: 14}
+        - {x: 8, y: 13}
+        - {x: 9, y: 13}
+        - {x: 9, y: 8}
+        - {x: 8, y: 8}
+        - {x: 8, y: 6}
+        - {x: 7, y: 6}
+        - {x: 7, y: 4}
+        - {x: 6, y: 4}
+        - {x: 6, y: 6}
+        - {x: 5, y: 6}
+      physicsShape:
+      - - {x: 2, y: -15}
+        - {x: 3, y: -15}
+        - {x: 3, y: -13}
+        - {x: 4, y: -13}
+        - {x: 4, y: -10}
+        - {x: 5, y: -10}
+        - {x: 5, y: -7}
+        - {x: 6, y: -7}
+        - {x: 6, y: -4}
+        - {x: 7, y: -4}
+        - {x: 7, y: 3}
+        - {x: 8, y: 3}
+        - {x: 8, y: 5}
+        - {x: 9, y: 5}
+        - {x: 9, y: 7}
+        - {x: 10, y: 7}
+        - {x: 10, y: 14}
+        - {x: 9, y: 14}
+        - {x: 9, y: 15}
+        - {x: 6, y: 15}
+        - {x: 6, y: 16}
+        - {x: -6, y: 16}
+        - {x: -6, y: 15}
+        - {x: -9, y: 15}
+        - {x: -9, y: 14}
+        - {x: -10, y: 14}
+        - {x: -10, y: 7}
+        - {x: -9, y: 7}
+        - {x: -9, y: 5}
+        - {x: -8, y: 5}
+        - {x: -8, y: 3}
+        - {x: -7, y: 3}
+        - {x: -7, y: -4}
+        - {x: -6, y: -4}
+        - {x: -6, y: -7}
+        - {x: -5, y: -7}
+        - {x: -5, y: -10}
+        - {x: -4, y: -10}
+        - {x: -4, y: -13}
+        - {x: -3, y: -13}
+        - {x: -3, y: -15}
+        - {x: -2, y: -15}
+        - {x: -2, y: -16}
+        - {x: 2, y: -16}
+      - - {x: -8, y: 6}
+        - {x: -8, y: 8}
+        - {x: -9, y: 8}
+        - {x: -9, y: 13}
+        - {x: -8, y: 13}
+        - {x: -8, y: 14}
+        - {x: -6, y: 14}
+        - {x: -6, y: 13}
+        - {x: -5, y: 13}
+        - {x: -5, y: 12}
+        - {x: -4, y: 12}
+        - {x: -4, y: 12}
+        - {x: -4, y: 11}
+        - {x: -3, y: 11}
+        - {x: -3, y: 8}
+        - {x: -4, y: 8}
+        - {x: -4, y: 7}
+        - {x: -5, y: 7}
+        - {x: -5, y: 6}
+        - {x: -6, y: 6}
+        - {x: -6, y: 4}
+        - {x: -7, y: 4}
+        - {x: -7, y: 6}
+      - - {x: 5, y: 7}
+        - {x: 4, y: 7}
+        - {x: 4, y: 8}
+        - {x: 3, y: 8}
+        - {x: 3, y: 11}
+        - {x: 4, y: 11}
+        - {x: 4, y: 12}
+        - {x: 5, y: 12}
+        - {x: 5, y: 13}
+        - {x: 6, y: 13}
+        - {x: 6, y: 14}
+        - {x: 8, y: 14}
+        - {x: 8, y: 13}
+        - {x: 9, y: 13}
+        - {x: 9, y: 8}
+        - {x: 8, y: 8}
+        - {x: 8, y: 6}
+        - {x: 7, y: 6}
+        - {x: 7, y: 4}
+        - {x: 6, y: 4}
+        - {x: 6, y: 6}
+        - {x: 5, y: 6}
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c973c74b4d608fa0800000000000000
+      internalID: -5800516149959231034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 416
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3dba1daa31b25180800000000000000
+      internalID: -9128038629156143813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 32
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cce9935dfb798df0800000000000000
+      internalID: -177474382344885050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_5
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 448
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 9, y: -15}
+        - {x: 8, y: -15}
+        - {x: 8, y: -14}
+        - {x: 7, y: -14}
+        - {x: 7, y: -13}
+        - {x: 5, y: -13}
+        - {x: 5, y: -12}
+        - {x: 4, y: -12}
+        - {x: 4, y: -11}
+        - {x: 5, y: -11}
+        - {x: 5, y: -10}
+        - {x: 6, y: -10}
+        - {x: 6, y: -9}
+        - {x: 7, y: -9}
+        - {x: 7, y: -8}
+        - {x: 8, y: -8}
+        - {x: 8, y: -7}
+        - {x: 9, y: -7}
+        - {x: 9, y: -6}
+        - {x: 10, y: -6}
+        - {x: 10, y: 4}
+        - {x: 9, y: 4}
+        - {x: 9, y: 7}
+        - {x: 10, y: 7}
+        - {x: 10, y: 8}
+        - {x: 11, y: 8}
+        - {x: 11, y: 9}
+        - {x: 12, y: 9}
+        - {x: 12, y: 16}
+        - {x: 6, y: 16}
+        - {x: 6, y: 15}
+        - {x: -6, y: 15}
+        - {x: -6, y: 16}
+        - {x: -12, y: 16}
+        - {x: -12, y: 9}
+        - {x: -11, y: 9}
+        - {x: -11, y: 8}
+        - {x: -10, y: 8}
+        - {x: -10, y: 7}
+        - {x: -9, y: 7}
+        - {x: -9, y: 4}
+        - {x: -10, y: 4}
+        - {x: -10, y: -6}
+        - {x: -9, y: -6}
+        - {x: -9, y: -7}
+        - {x: -8, y: -7}
+        - {x: -8, y: -8}
+        - {x: -7, y: -8}
+        - {x: -7, y: -9}
+        - {x: -6, y: -9}
+        - {x: -6, y: -10}
+        - {x: -5, y: -10}
+        - {x: -5, y: -11}
+        - {x: -4, y: -11}
+        - {x: -4, y: -12}
+        - {x: -5, y: -12}
+        - {x: -5, y: -13}
+        - {x: -7, y: -13}
+        - {x: -7, y: -14}
+        - {x: -8, y: -14}
+        - {x: -8, y: -15}
+        - {x: -9, y: -15}
+        - {x: -9, y: -16}
+        - {x: 9, y: -16}
+      - - {x: -8, y: 11}
+        - {x: -10, y: 11}
+        - {x: -10, y: 9}
+        - {x: -8, y: 9}
+        - {x: -8, y: 8}
+        - {x: -7, y: 8}
+        - {x: -7, y: 7}
+        - {x: -6, y: 7}
+        - {x: -6, y: 8}
+        - {x: -5, y: 8}
+        - {x: -5, y: 9}
+        - {x: -4, y: 9}
+        - {x: -4, y: 11}
+        - {x: -5, y: 11}
+        - {x: -5, y: 12}
+        - {x: -8, y: 12}
+      - - {x: 4, y: 11}
+        - {x: 4, y: 9}
+        - {x: 5, y: 9}
+        - {x: 5, y: 8}
+        - {x: 6, y: 8}
+        - {x: 6, y: 7}
+        - {x: 7, y: 7}
+        - {x: 7, y: 8}
+        - {x: 8, y: 8}
+        - {x: 8, y: 9}
+        - {x: 10, y: 9}
+        - {x: 10, y: 11}
+        - {x: 8, y: 11}
+        - {x: 8, y: 12}
+        - {x: 7, y: 12}
+        - {x: 7, y: 13}
+        - {x: 6, y: 13}
+        - {x: 6, y: 12}
+        - {x: 5, y: 12}
+        - {x: 5, y: 11}
+      physicsShape:
+      - - {x: 9, y: -15}
+        - {x: 8, y: -15}
+        - {x: 8, y: -14}
+        - {x: 7, y: -14}
+        - {x: 7, y: -13}
+        - {x: 5, y: -13}
+        - {x: 5, y: -12}
+        - {x: 4, y: -12}
+        - {x: 4, y: -11}
+        - {x: 5, y: -11}
+        - {x: 5, y: -10}
+        - {x: 6, y: -10}
+        - {x: 6, y: -9}
+        - {x: 7, y: -9}
+        - {x: 7, y: -8}
+        - {x: 8, y: -8}
+        - {x: 8, y: -7}
+        - {x: 9, y: -7}
+        - {x: 9, y: -6}
+        - {x: 10, y: -6}
+        - {x: 10, y: 4}
+        - {x: 9, y: 4}
+        - {x: 9, y: 7}
+        - {x: 10, y: 7}
+        - {x: 10, y: 8}
+        - {x: 11, y: 8}
+        - {x: 11, y: 9}
+        - {x: 12, y: 9}
+        - {x: 12, y: 16}
+        - {x: 6, y: 16}
+        - {x: 6, y: 15}
+        - {x: -6, y: 15}
+        - {x: -6, y: 16}
+        - {x: -12, y: 16}
+        - {x: -12, y: 9}
+        - {x: -11, y: 9}
+        - {x: -11, y: 8}
+        - {x: -10, y: 8}
+        - {x: -10, y: 7}
+        - {x: -9, y: 7}
+        - {x: -9, y: 4}
+        - {x: -10, y: 4}
+        - {x: -10, y: -6}
+        - {x: -9, y: -6}
+        - {x: -9, y: -7}
+        - {x: -8, y: -7}
+        - {x: -8, y: -8}
+        - {x: -7, y: -8}
+        - {x: -7, y: -9}
+        - {x: -6, y: -9}
+        - {x: -6, y: -10}
+        - {x: -5, y: -10}
+        - {x: -5, y: -11}
+        - {x: -4, y: -11}
+        - {x: -4, y: -12}
+        - {x: -5, y: -12}
+        - {x: -5, y: -13}
+        - {x: -7, y: -13}
+        - {x: -7, y: -14}
+        - {x: -8, y: -14}
+        - {x: -8, y: -15}
+        - {x: -9, y: -15}
+        - {x: -9, y: -16}
+        - {x: 9, y: -16}
+      - - {x: -8, y: 11}
+        - {x: -10, y: 11}
+        - {x: -10, y: 9}
+        - {x: -8, y: 9}
+        - {x: -8, y: 8}
+        - {x: -7, y: 8}
+        - {x: -7, y: 7}
+        - {x: -6, y: 7}
+        - {x: -6, y: 8}
+        - {x: -5, y: 8}
+        - {x: -5, y: 9}
+        - {x: -4, y: 9}
+        - {x: -4, y: 11}
+        - {x: -5, y: 11}
+        - {x: -5, y: 12}
+        - {x: -8, y: 12}
+      - - {x: 4, y: 11}
+        - {x: 4, y: 9}
+        - {x: 5, y: 9}
+        - {x: 5, y: 8}
+        - {x: 6, y: 8}
+        - {x: 6, y: 7}
+        - {x: 7, y: 7}
+        - {x: 7, y: 8}
+        - {x: 8, y: 8}
+        - {x: 8, y: 9}
+        - {x: 10, y: 9}
+        - {x: 10, y: 11}
+        - {x: 8, y: 11}
+        - {x: 8, y: 12}
+        - {x: 7, y: 12}
+        - {x: 7, y: 13}
+        - {x: 6, y: 13}
+        - {x: 6, y: 12}
+        - {x: 5, y: 12}
+        - {x: 5, y: 11}
+      tessellationDetail: 0
+      bones: []
+      spriteID: bef6a08d957ae8660800000000000000
+      internalID: 7390028042880053227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_6
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8672b3654248021f0800000000000000
+      internalID: -1071711419713771672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_7
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 464
+        width: 96
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a3d18c7aa004abc0800000000000000
+      internalID: -3772889855596309592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_8
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 464
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1dda03f00ed0ef80800000000000000
+      internalID: -8079213635843728102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 416
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c85e260d75116150800000000000000
+      internalID: 5863991816531892424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_10
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 428
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 169f01068e53604a0800000000000000
+      internalID: -6627550529468696223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_11
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 16
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d754d8be9aca75f60800000000000000
+      internalID: 8023071106985182589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_12
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 96
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f6b0e89ff04dcfa0800000000000000
+      internalID: -5778891280320776455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_13
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 416
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b08f6f009ad100a0800000000000000
+      internalID: -6917007240395259725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_14
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 256
+        width: 16
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5489c2b845ee5bc0800000000000000
+      internalID: -3792341735799421861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 384
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0868d13146cf7d770800000000000000
+      internalID: 8635648317253846656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_16
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8812bb3b06dccb50800000000000000
+      internalID: 6614897296434927758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_17
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 288
+        width: 16
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 497b24f6621b56240800000000000000
+      internalID: 4784424957784536980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 352
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5133943dfabe73c0800000000000000
+      internalID: -4359841792576507557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_up1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 351
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e18d64470fdc7000800000000000000
+      internalID: 35148119417913830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_up2
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 351
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 412c45eb8b30c3e60800000000000000
+      internalID: 7943227934776803860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_up3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 351
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71149d1dbd102f500800000000000000
+      internalID: 428406958183760151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_22
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 320
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46b7b5571248477c0800000000000000
+      internalID: -4074486483625739420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_down1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 319
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 451fd053cac5e46c0800000000000000
+      internalID: -4157283511322152620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_down2
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 319
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3648122d1a75c2680800000000000000
+      internalID: -8778545221125176221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_down3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 319
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc505c083ceac33e0800000000000000
+      internalID: -2072589573795019316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_26
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 288
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4ab4dc78ee2a410800000000000000
+      internalID: 1487013094017967344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_sideways1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 287
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f058933444ed51970800000000000000
+      internalID: 8725124237867189519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_sideways2
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 287
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506e07d800a445ff0800000000000000
+      internalID: -48332329760791035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_sideways3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 287
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be44c50d4b2ff6490800000000000000
+      internalID: -7750709575277591317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_30
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 256
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc29cef8d31ef0520800000000000000
+      internalID: 2670600758577894095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_31
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 224
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a3cd6b883b257e80800000000000000
+      internalID: -8181585626191248472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_idleup1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 223
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdeb85844bd27d3b0800000000000000
+      internalID: -5487867368596521253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_idleup2
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 223
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e19e0714839ac2c00800000000000000
+      internalID: 877262086511585566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_idleup3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 223
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8601e81524cc33d0800000000000000
+      internalID: -3225487569493883252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_35
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5d4fa4b17926a910800000000000000
+      internalID: 1848210265421598042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_36
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 224
+        width: 96
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d33154f7fa0fe650800000000000000
+      internalID: 6264237666767811542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_37
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 224
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08aa60ecfd35caa10800000000000000
+      internalID: 1922003361679714944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_38
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 192
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97334af4826761320800000000000000
+      internalID: 2528338156322042745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_idle1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 191
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9b3ab6e22bf2da30800000000000000
+      internalID: 4238726326627482524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_idle2
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 191
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79da7772517005eb0800000000000000
+      internalID: -4733275420928529001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_idle3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 191
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b5f1773e94c03170800000000000000
+      internalID: 8156235108982060465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_idleside1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 159
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d844de7841548490800000000000000
+      internalID: -7744976087363073835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_idleside2
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 159
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c36efbd3c9a5bb260800000000000000
+      internalID: 7114379663459214908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: char_idleside3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 159
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcd9d06d3e8dcc740800000000000000
+      internalID: 5173748545002249675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_45
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 414
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afe906d0815a73e44baa9f1790a078b0
+      internalID: 62881047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_46
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 448
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8643dcc530f6004682997b2b94680d9
+      internalID: 111626233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_47
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 288
+        width: 16
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f883f86d1d6864c97418e29723f82e
+      internalID: 697737924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_48
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 432
+        width: 96
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478cfe97ba272f44f85d495b92bb7449
+      internalID: 1375674293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_19
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 250
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d67f8b5f0f90df7428ecfb848122b1bb
+      internalID: 43315683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_20
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 250
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7265ed6fe4edbfe438e3ba41f3c921f5
+      internalID: -1889980363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_21
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 251
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e142e2f1db8dd4ab13e6da7462d53b
+      internalID: -914898540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_23
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 298
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219a463d1b425e047bafdaa398f34f91
+      internalID: -1548891135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: asses spread sheet 6_24
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 302
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81d499903e3c9614882d2fb028980230
+      internalID: -1391906775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0ac376e68de814643b667c977cf9dbfe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      3: -2072589573795019316
+      asses spread sheet 6_0: 2915760470440526444
+      asses spread sheet 6_1: -7924994047747484479
+      asses spread sheet 6_10: -6627550529468696223
+      asses spread sheet 6_11: 8023071106985182589
+      asses spread sheet 6_12: -5778891280320776455
+      asses spread sheet 6_13: -6917007240395259725
+      asses spread sheet 6_14: -3792341735799421861
+      asses spread sheet 6_15: 8635648317253846656
+      asses spread sheet 6_16: 6614897296434927758
+      asses spread sheet 6_17: 4784424957784536980
+      asses spread sheet 6_18: -4359841792576507557
+      asses spread sheet 6_19: 43315683
+      asses spread sheet 6_2: -5800516149959231034
+      asses spread sheet 6_20: -1889980363
+      asses spread sheet 6_21: -914898540
+      asses spread sheet 6_22: -4074486483625739420
+      asses spread sheet 6_23: -1548891135
+      asses spread sheet 6_24: -1391906775
+      asses spread sheet 6_26: 1487013094017967344
+      asses spread sheet 6_3: -9128038629156143813
+      asses spread sheet 6_30: 2670600758577894095
+      asses spread sheet 6_31: -8181585626191248472
+      asses spread sheet 6_35: 1848210265421598042
+      asses spread sheet 6_36: 6264237666767811542
+      asses spread sheet 6_37: 1922003361679714944
+      asses spread sheet 6_38: 2528338156322042745
+      asses spread sheet 6_4: -177474382344885050
+      asses spread sheet 6_45: 62881047
+      asses spread sheet 6_46: 111626233
+      asses spread sheet 6_47: 697737924
+      asses spread sheet 6_48: 1375674293
+      asses spread sheet 6_5: 7390028042880053227
+      asses spread sheet 6_6: -1071711419713771672
+      asses spread sheet 6_7: -3772889855596309592
+      asses spread sheet 6_8: -8079213635843728102
+      asses spread sheet 6_9: 5863991816531892424
+      char_down1: -4157283511322152620
+      char_down2: -8778545221125176221
+      char_down3: -2072589573795019316
+      char_idle1: 4238726326627482524
+      char_idle2: -4733275420928529001
+      char_idle3: 8156235108982060465
+      char_idleside1: -7744976087363073835
+      char_idleside2: 7114379663459214908
+      char_idleside3: 5173748545002249675
+      char_idleup1: -5487867368596521253
+      char_idleup2: 877262086511585566
+      char_idleup3: -3225487569493883252
+      char_sideways1: 8725124237867189519
+      char_sideways2: -48332329760791035
+      char_sideways3: -7750709575277591317
+      char_up1: 35148119417913830
+      char_up2: 7943227934776803860
+      char_up3: 428406958183760151
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

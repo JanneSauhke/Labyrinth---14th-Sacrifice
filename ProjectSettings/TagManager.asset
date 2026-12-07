@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Vase
+  - Wall
+  - VisionChecker
+  - AdjustableLight
+  - Corner
+  - Traptile
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Room
+  - DarknessMask
+  - Player
+  - Wall
+  - Vase
+  - Corner
+  - PlayerFeet
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Enviroment
+    uniqueID: 1345671647
+    locked: 0
+  - name: Objects
+    uniqueID: 1939740939
+    locked: 0
+  - name: Unlit
+    uniqueID: 101557431
+    locked: 0
+  - name: Player
+    uniqueID: 4076893813
+    locked: 0
+  - name: Monster
+    uniqueID: 1671628971
+    locked: 0
+  m_RenderingLayers:
+  - Default
